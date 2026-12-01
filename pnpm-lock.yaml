@@ -27,8 +27,8 @@ importers:
         specifier: 18.2.0
         version: 18.2.0(react@18.2.0)
       roamjs-components:
-        specifier: 0.86.4
-        version: 0.86.4(keaiidtj3sy5ha4ln2ijx64k5u)
+        specifier: 0.91.0
+        version: 0.91.0(keaiidtj3sy5ha4ln2ijx64k5u)
       tldraw:
         specifier: 3.15.5
         version: 3.15.5(@types/react-dom@18.2.0)(@types/react@18.2.0)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
@@ -3324,8 +3324,8 @@ packages:
     deprecated: Rimraf versions prior to v4 are no longer supported
     hasBin: true
 
-  roamjs-components@0.86.4:
-    resolution: {integrity: sha512-1v9HhrUSGxTN7GsohsqC5ZCAmADwecKBZAYnxn72RXPIdrltaiEL9v6xrgi+M8tfENEODY+KcvnjZVsz7vOERQ==}
+  roamjs-components@0.91.0:
+    resolution: {integrity: sha512-//JW3qVxBq4OHtdRb6dsCwxWHywY+Yl6A/Tjk8e8CCsn+gpIUxUgxRQvc53zBIt4v2TRS1Q9hh8XyYHD/5DAfw==}
     engines: {node: '>=16.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -7543,7 +7543,7 @@ snapshots:
     dependencies:
       glob: 7.2.3
 
-  roamjs-components@0.86.4(keaiidtj3sy5ha4ln2ijx64k5u):
+  roamjs-components@0.91.0(keaiidtj3sy5ha4ln2ijx64k5u):
     dependencies:
       '@blueprintjs/core': 3.50.4(patch_hash=x3zagppzlahhgxgudquqcrc5xa)(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
       '@blueprintjs/datetime': 3.23.14(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
